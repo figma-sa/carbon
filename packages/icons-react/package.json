@@ -1,0 +1,48 @@
+{
+  "name": "@carbon/icons-react",
+  "description": "React components for icons in digital and software products using the Carbon Design System",
+  "version": "11.84.0",
+  "license": "Apache-2.0",
+  "main": "lib/index.js",
+  "module": "es/index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/figma-sa/carbon.git",
+    "directory": "packages/icons-react"
+  },
+  "bugs": "https://github.com/figma-sa/carbon/issues",
+  "files": [
+    "es",
+    "lib"
+  ],
+  "keywords": [
+    "ibm",
+    "elements",
+    "carbon",
+    "carbon-elements",
+    "carbon-design-system",
+    "components",
+    "react"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "yarn clean && node tasks/build.js",
+    "clean": "rimraf es lib"
+  },
+  "peerDependencies": {
+    "react": ">=16"
+  },
+  "dependencies": {
+    "@carbon/icon-helpers": "^10.78.0",
+    "prop-types": "^15.8.1"
+  },
+  "devDependencies": {
+    "@carbon/icon-build-helpers": "^1.61.0",
+    "@carbon/icons": "^11.84.0",
+    "rimraf": "^6.0.1"
+  },
+  "sideEffects": false
+}
